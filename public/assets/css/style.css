@@ -1,0 +1,29 @@
+
+/* v2 styles */
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Helvetica Neue,Arial,Noto Sans;margin:0;background:#0f172a;color:#e2e8f0}
+a{color:#93c5fd;text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:1000px;margin:24px auto;padding:0 16px}
+.site-header{background:linear-gradient(90deg,#111827,#1f2937);border-bottom:1px solid #374151}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;gap:12px}
+.nav .brand{display:flex;align-items:center;gap:8px;font-weight:800;color:#e5e7eb}
+.logo{width:28px;height:28px;border-radius:6px;object-fit:cover}
+.nav ul{list-style:none;display:flex;gap:12px;margin:0;padding:0}
+.nav ul li a,.nav .welcome{color:#e5e7eb;padding:8px 10px;border-radius:8px}
+.nav ul li a:hover{background:#374151}
+.search{flex:1;max-width:420px}
+.flash{margin:12px 16px;padding:10px 12px;border-radius:6px}
+.flash.success{background:#065f46}.flash.error{background:#7f1d1d}
+.card{background:#111827;border:1px solid #374151;padding:16px;border-radius:12px;margin-bottom:16px}
+.input{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #334155;background:#0b1220;color:#e2e8f0}
+.input:focus{outline:none;border-color:#60a5fa;box-shadow:0 0 0 3px rgba(59,130,246,.25)}
+.button{display:inline-block;padding:10px 14px;border-radius:10px;background:#3b82f6;color:#fff;border:0;cursor:pointer;font-weight:700}
+.button.secondary{background:#64748b}.button.danger{background:#ef4444}
+.grid{display:grid;gap:16px}
+.post-card{display:grid;grid-template-columns:140px 1fr;gap:12px}
+.post-card .thumb{width:140px;height:96px;border-radius:10px;object-fit:cover;background:#0b1220;border:1px solid #243043}
+.post-meta{color:#9ca3af;font-size:14px;margin:6px 0 12px}
+.catbar{display:flex;flex-wrap:wrap;gap:8px;padding:8px 16px;border-top:1px solid #374151;border-bottom:1px solid #374151;background:#0b1220}
+.chip{padding:6px 10px;border-radius:999px;background:#1f2937;color:#cbd5e1;border:1px solid #374151}
+textarea.input{min-height:180px}
+figure img{max-width:100%;border-radius:8px}
+.site-footer{text-align:center;padding:18px 0;border-top:1px solid #374151;background:#0b1220;margin-top:24px}
